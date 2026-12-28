@@ -1,4 +1,5 @@
-# One Line You Say to Your Alarm Clock (r2)
+# One Line to Your Alarm Clock
 
-Writes one 108-character line to `/output/entry.txt`.
-Run with `python3 main.py`.
+A small stdlib-only program that writes one line (at most 160 characters) to `/output/entry.txt`, with `./entry.txt` as a fallback.
+
+Run: `python3 main.py`
